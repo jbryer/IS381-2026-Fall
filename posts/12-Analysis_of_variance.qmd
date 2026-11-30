@@ -1,0 +1,16 @@
+---
+title: "Analysis of variance"
+date: 2026-11-30
+draft: false
+description: "Slides and recording for the *Analysis of variance* meetup."
+categories: ["Meetups"]
+image: "12-Analysis_of_variance.png"
+---
+
+
+[Click here](/slides/12-ANOVA.html#1) to open the slides([PDF](/slides/12-ANOVA.pdf)).
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ZDwgntJb29o" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+
