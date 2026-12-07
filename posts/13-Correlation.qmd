@@ -1,0 +1,16 @@
+---
+title: "Correlation"
+date: 2026-12-07
+draft: false
+description: "Slides and recording for the *Correlation* meetup."
+categories: ["Meetups"]
+image: "13-Correlation.png"
+---
+
+
+[Click here](/slides/13-Correlation.html#1) to open the slides([PDF](/slides/13-Correlation.pdf)).
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/jHqZzli8QCU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+

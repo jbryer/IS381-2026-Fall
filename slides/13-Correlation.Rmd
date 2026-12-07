@@ -2,7 +2,7 @@
 title: "Correlation"
 subtitle: "IS381 - Statistics and Probability with R"
 author: Jason Bryer, Ph.D.
-date: "May 4, 2026"
+date: "Week 13"
 output:
   xaringan::moon_reader:
     css: ["assets/mtheme_max.css", "assets/fonts_mtheme_max.css"]
@@ -492,18 +492,25 @@ shiny::runApp(paste0(find.package('VisualStats'), '/shiny/simulated_correlation'
 ```
 
 
+
 ---
-class: left, font140
+class: left, font120
 # One Minute Paper
 
 .pull-left[
 1. What was the most important thing you learned during this class?
+
 2. What important question remains unanswered for you?
 ]
 .pull-right[
 ```{r, echo=FALSE, fig.width=5, fig.height=5}
-qrcode::qr_code(one_minute_paper) |> plot(col = c('#FAFAFA', 'black'))
+omp_link <- get_omp_link(
+	course = course,
+	semester = paste0(semester, year),
+	topic = 'Correlation'
+)
+qrcode::qr_code(omp_link) |> plot(col = c('#FAFAFA', 'black'))
 ```
+.center[.font50[[Scan the QR code or click here to  
+complete the One Minute Paper](`r omp_link`)]]
 ]
-
-`r one_minute_paper`
